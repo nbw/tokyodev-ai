@@ -15,6 +15,9 @@
     "prompt-stream": "node --env-file=.env prompt-stream.js",
     "structured": "node --env-file=.env structured-output.js",
     "weather": "node --env-file=.env no-live-information.js",
+    "single-speaker": "node --env-file=.env single-speaker.js",
+    "multi-speaker": "node --env-file=.env multi-speaker.js",
+    "non-english-speaker": "node --env-file=.env non-english-speaker.js",
     "system-prompt": "node --env-file=.env system-prompt.js",
     "thinking": "node --env-file=.env thinking.js"
   },
