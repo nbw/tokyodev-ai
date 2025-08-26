@@ -1,13 +1,15 @@
 export async function getWeather(city) {
   const apiKey = process.env.WEATHER_API;
-  const baseUrl = 'http://api.weatherapi.com/v1/current.json';
+  const baseUrl = "http://api.weatherapi.com/v1/current.json";
 
   try {
     const url = `${baseUrl}?key=${apiKey}&q=${encodeURIComponent(city)}`;
     const response = await fetch(url);
 
     if (!response.ok) {
-      throw new Error(`Failed to fetch weather for ${date}`);
+      throw new Error(
+        `Failed to fetch weather for ${city} on ${new Date().toLocaleDateString()}`,
+      );
     }
 
     const data = await response.json();
